@@ -21,7 +21,7 @@ $ brew install ant
 *Run in your console the following commands*
 
 ```bash
-$ echo "build.number=0" > ./bower_components/easyxdm/build.number
+$ echo "build.number=0" > ./node_modules/@bower_components/easyxdm/build.number
 ```
 
 ```bash
