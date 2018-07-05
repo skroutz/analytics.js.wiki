@@ -25,12 +25,12 @@ $ echo "build.number=0" > ./bower_components/easyxdm/build.number
 ```
 
 ```bash
-$ cd ./bower_components/easyxdm/ && ant
+$ cd ./node_modules/@bower_components/easyxdm/ && ant
 ```
 
 #### Update the new version of easyXDM in `./vendor`
 ```bash
-$ cp ./bower_components/easyxdm/work/easyXDM{.min,}.js ./vendor
+$ cp ./node_modules/@bower_components/easyxdm/work/easyXDM{.min,}.js ./vendor
 ```
 
 Commit the new version of easyXDM in `./vendor`
